@@ -1,0 +1,356 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"></head><body>
+<!-- Artifact page: the publish step adds the doctype/head/body skeleton, so none here. make_mockup.py wraps a copy for local capture. -->
+<title>Trellies Burglar Security Gates</title>
+<meta name="description" content="Trellies Burglar Security Gates: Security Gates in Sophiatown, Johannesburg.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Trade sample template. Filled by mockup/make_mockup.py; colours come from the trade preset in trades.json.
+   A client mock-up is a single light look on purpose: it shows how the business's own site will look. */
+:root{
+  --ground:#F1F0EE;
+  --ink:#1B1D24;
+  --ink-2:#555866;
+  --line:#D9D8DE;
+  --accent:#D8342C;
+  --accent-ink:#FFFFFF;
+  --pop:#E8B33A;
+  --panel:#FFFFFF; --wa:#1F9D55;
+  --display:'Barlow Semi Condensed','Arial Narrow',system-ui,sans-serif;
+  --body:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{margin:0; background:var(--ground); color:var(--ink); font-family:var(--body); font-size:17px; line-height:1.55; overflow-x:hidden}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--panel)}
+a{color:inherit}
+.wrap{max-width:1120px; margin:0 auto; padding-left:max(18px, env(safe-area-inset-left,0px)); padding-right:max(18px, env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display); line-height:1.02; margin:0; text-wrap:balance; letter-spacing:-.005em}
+.eyebrow{font-family:var(--mono); font-size:12px; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-2)}
+.mark{background:linear-gradient(transparent 58%, var(--accent) 58% 92%, transparent 92%); padding:0 .06em}
+
+.preview{background:var(--ink); color:#DCE3EE; font-size:13px}
+.preview .wrap{padding-block:7px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap}
+
+header{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:var(--panel); border-bottom:1px solid var(--line)}
+header .wrap{padding-block:12px; display:flex; justify-content:space-between; align-items:center; gap:12px}
+.logo{display:flex; align-items:center; gap:10px; text-decoration:none; min-width:0}
+.logo svg{flex:none}
+.logo span{font-family:var(--display); font-weight:800; font-size:19px; line-height:1; text-transform:uppercase; letter-spacing:.02em; overflow-wrap:anywhere}
+.logo small{display:block; font-family:var(--mono); font-size:10px; letter-spacing:.12em; color:var(--ink-2); margin-top:3px; font-weight:500}
+nav.links{display:flex; gap:22px; font-size:15px; font-weight:600}
+nav.links a{text-decoration:none; color:var(--ink-2)} nav.links a:hover{color:var(--ink)}
+
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; font-family:var(--body); font-weight:700; font-size:16px; padding:14px 20px; border-radius:10px; text-decoration:none; border:2px solid var(--ink); cursor:pointer; transition:transform .15s ease, background .15s ease, color .15s ease; white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn.wa{background:var(--wa); border-color:var(--wa); color:#fff}
+.btn.wa:hover{background:#17844A; border-color:#17844A}
+.btn.solid{background:var(--ink); color:#fff}
+.btn.solid:hover{background:var(--ink-2); border-color:var(--ink-2)}
+.btn.ghost{background:var(--panel); color:var(--ink)}
+.btn.ghost:hover{background:var(--ink); color:#fff}
+.btn.sm{padding:9px 14px; font-size:14px; border-radius:8px}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--pop); outline-offset:2px}
+.btn svg{flex:none}
+
+.hero{background:var(--panel)}
+.hero .wrap{padding-block:30px 44px; display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center}
+.hero h1{font-size:clamp(42px,7vw,78px); font-weight:800; text-transform:uppercase; margin:12px 0 16px}
+.hero p.lead{font-size:19px; color:var(--ink-2); max-width:32em; margin:0 0 24px}
+.cta{display:flex; gap:12px; flex-wrap:wrap}
+.facts{display:flex; flex-wrap:wrap; gap:8px 18px; margin:22px 0 0; padding:0; list-style:none; font-size:15px; font-weight:600}
+.facts li{display:flex; align-items:center; gap:7px}
+.facts li::before{content:""; width:9px; height:9px; border-radius:2px; background:var(--pop)}
+.facts li.star::before{display:none}
+.facts li.star b{color:var(--pop); letter-spacing:.05em}
+.photo{position:relative; margin:0; border-radius:14px; overflow:hidden; background:var(--ink); aspect-ratio:4/5; max-width:100%}
+.photo img{width:100%; height:100%; object-fit:cover; display:block}
+.photo.art{display:grid; place-items:center; background:
+  repeating-linear-gradient(0deg, transparent 0 31px, color-mix(in srgb, var(--accent) 14%, transparent) 31px 32px),
+  repeating-linear-gradient(90deg, transparent 0 31px, color-mix(in srgb, var(--accent) 14%, transparent) 31px 32px), var(--ink)}
+.photo.art svg{width:42%; height:auto; opacity:.95}
+.photo figcaption{position:absolute; left:12px; bottom:12px; right:12px; display:flex; justify-content:space-between; align-items:center; gap:8px; background:color-mix(in srgb, var(--ink) 88%, transparent); color:#fff; padding:10px 12px; border-radius:9px; font-size:14px}
+.photo figcaption b{font-family:var(--mono); font-weight:500; font-size:11px; letter-spacing:.08em; background:var(--accent); color:var(--accent-ink); padding:3px 7px; border-radius:4px; text-transform:uppercase; white-space:nowrap}
+
+.band{background:var(--accent)}
+.band .wrap{padding-block:14px; display:flex; flex-wrap:wrap; gap:6px 26px; justify-content:center; font-family:var(--display); font-weight:700; font-size:18px; text-transform:uppercase; letter-spacing:.03em; color:var(--accent-ink)}
+
+section{padding-block:60px}
+.head{display:flex; flex-direction:column; gap:10px; margin-bottom:28px; max-width:40em}
+section h2{font-size:clamp(32px,4.6vw,48px); font-weight:800; text-transform:uppercase}
+.head p{margin:0; color:var(--ink-2); font-size:18px}
+
+.services{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.svc{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px; display:flex; flex-direction:column; gap:10px; min-width:0; transition:border-color .15s ease, transform .15s ease}
+.svc:hover{border-color:var(--ink-2); transform:translateY(-2px)}
+.svc .ic{width:46px; height:46px; border-radius:10px; background:var(--ink); display:grid; place-items:center; color:var(--accent)}
+.svc h3{font-size:23px; font-weight:700; text-transform:uppercase}
+.svc p{margin:0; color:var(--ink-2); font-size:16px}
+
+.steps{background:var(--ink); color:#fff}
+.steps .head p{color:#C3CCD9}
+.steps .eyebrow{color:var(--accent)}
+.steplist{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; counter-reset:s; margin:0; padding:0; list-style:none}
+.steplist li{border-top:3px solid var(--accent); padding-top:16px; display:flex; flex-direction:column; gap:8px}
+.steplist li::before{counter-increment:s; content:"Step " counter(s); font-family:var(--mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent)}
+.steplist h3{font-size:24px; font-weight:700; text-transform:uppercase}
+.steplist p{margin:0; color:#CFD6E1; font-size:16px}
+
+.reviews{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.rev{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px; margin:0; display:flex; flex-direction:column; gap:12px}
+.rev .stars{color:var(--pop); letter-spacing:.12em; font-size:15px}
+.rev blockquote{margin:0; font-size:17px}
+.rev figcaption{font-size:14px; color:var(--ink-2); font-weight:600}
+
+.visit{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+.visit.one{grid-template-columns:1fr; max-width:720px}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:24px; min-width:0}
+.card h3{font-size:24px; font-weight:700; text-transform:uppercase; margin-bottom:14px}
+table.hours{width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums}
+table.hours td{padding:9px 0; border-bottom:1px solid var(--line); font-size:16px}
+table.hours td:last-child{text-align:right; font-family:var(--mono); font-size:14px}
+table.hours tr.today td{font-weight:700}
+table.hours tr.today td:first-child::after{content:"Today"; margin-left:8px; font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; background:var(--accent); color:var(--accent-ink); padding:2px 6px; border-radius:4px; vertical-align:2px}
+.addr{font-size:18px; font-weight:600; margin:0 0 6px}
+.muted{color:var(--ink-2); margin:0 0 16px; font-size:16px}
+.num{font-family:var(--mono); font-size:15px; user-select:all}
+.row{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+
+form{display:grid; gap:14px}
+.two{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+label{display:flex; flex-direction:column; gap:6px; font-weight:600; font-size:15px}
+input,textarea,select{font:inherit; font-size:16px; padding:13px 14px; border:1.5px solid var(--line); border-radius:9px; background:#F8F9FB; color:var(--ink); width:100%; min-width:0}
+input:focus,textarea:focus,select:focus{border-color:var(--ink); background:#fff}
+textarea{min-height:110px; resize:vertical}
+.note{font-size:14px; color:var(--ink-2); margin:0}
+#sent{font-weight:600; color:var(--wa)}
+
+footer{background:var(--ink); color:#C3CCD9; font-size:14px}
+footer .wrap{padding-block:26px 90px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px}
+footer b{color:#fff}
+
+.float{position:fixed; right:calc(16px + env(safe-area-inset-right,0px)); bottom:calc(16px + env(safe-area-inset-bottom,0px)); z-index:30; width:58px; height:58px; border-radius:50%; background:var(--wa); display:grid; place-items:center; box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.float.call{background:var(--ink)}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr; gap:26px; padding-block:22px 36px}
+  .photo{aspect-ratio:4/3.4}
+  nav.links{display:none}
+  .services,.steplist,.visit,.reviews{grid-template-columns:1fr}
+}
+@media (max-width:460px){
+  .two{grid-template-columns:1fr}
+  .cta .btn{flex:1 1 100%}
+  .logo span{font-size:17px}
+  section{padding-block:48px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.svc{transition:none}.btn:hover,.svc:hover{transform:none}}
+/* Premium look, added when facts.json has "style": "premium". Layers on top of the base template. */
+header{background:color-mix(in srgb, var(--panel) 74%, transparent); -webkit-backdrop-filter:blur(14px) saturate(1.4); backdrop-filter:blur(14px) saturate(1.4); border-bottom-color:color-mix(in srgb, var(--line) 70%, transparent)}
+body::before{background:color-mix(in srgb, var(--panel) 74%, transparent)}
+
+/* Hero: dark ground with soft colour glows, so the glass cards read as glass */
+.hero{position:relative; overflow:hidden; color:#fff; background:
+  radial-gradient(60% 70% at 85% 20%, color-mix(in srgb, var(--accent) 38%, transparent), transparent 70%),
+  radial-gradient(50% 60% at 10% 100%, color-mix(in srgb, var(--pop) 30%, transparent), transparent 70%),
+  var(--ink)}
+.hero::after{content:""; position:absolute; inset:0; pointer-events:none; opacity:.5; background:
+  repeating-linear-gradient(90deg, transparent 0 63px, rgba(255,255,255,.05) 63px 64px),
+  repeating-linear-gradient(0deg, transparent 0 63px, rgba(255,255,255,.05) 63px 64px);
+  -webkit-mask-image:radial-gradient(70% 80% at 70% 40%, #000, transparent); mask-image:radial-gradient(70% 80% at 70% 40%, #000, transparent)}
+.hero .wrap{position:relative; z-index:1; padding-block:56px 64px}
+.hero .eyebrow{color:var(--accent)}
+.hero h1{color:#fff}
+.hero .mark{background:none; color:var(--accent); padding:0}
+.hero p.lead{color:rgba(255,255,255,.78)}
+.hero .btn.ghost{background:rgba(255,255,255,.08); color:#fff; border-color:rgba(255,255,255,.35); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px)}
+.hero .btn.ghost:hover{background:#fff; color:var(--ink); border-color:#fff}
+.hero .facts{color:rgba(255,255,255,.9)}
+.hero .facts li.star b{color:var(--accent)}
+
+.glass{background:linear-gradient(140deg, rgba(255,255,255,.16), rgba(255,255,255,.06)); border:1px solid rgba(255,255,255,.2);
+  -webkit-backdrop-filter:blur(18px) saturate(1.4); backdrop-filter:blur(18px) saturate(1.4); box-shadow:0 24px 60px rgba(0,0,0,.35); color:#fff}
+.stage{position:relative; display:grid; place-items:center; min-height:470px; padding:34px 10px}
+.stage .orb{position:absolute; border-radius:50%; filter:blur(4px)}
+.stage .o1{width:230px; height:230px; right:2%; top:2%; background:radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--accent) 95%, #fff), color-mix(in srgb, var(--accent) 50%, transparent) 60%, transparent 72%)}
+.stage .o2{width:160px; height:160px; left:0; bottom:6%; background:radial-gradient(circle at 40% 40%, color-mix(in srgb, var(--pop) 90%, #fff), color-mix(in srgb, var(--pop) 40%, transparent) 60%, transparent 72%)}
+.chat{position:relative; width:min(380px, 100%); border-radius:22px; padding:16px; display:flex; flex-direction:column; gap:10px}
+.chat-top{display:flex; align-items:center; gap:10px; padding-bottom:12px; border-bottom:1px solid rgba(255,255,255,.14)}
+.chat-top .av{width:36px; height:36px; border-radius:50%; flex:none}
+.chat-top .av svg{display:block}
+.chat-top b{font-size:15px; line-height:1.2; display:block}
+.chat-top small{display:block; font-size:12px; color:rgba(255,255,255,.65)}
+.bub{margin:0; max-width:86%; padding:10px 13px; border-radius:14px; font-size:15px; line-height:1.4}
+.bub.in{background:rgba(255,255,255,.14); border-top-left-radius:4px; align-self:flex-start}
+.bub.out{background:color-mix(in srgb, var(--wa) 88%, transparent); border-top-right-radius:4px; align-self:flex-end}
+.bub time{display:block; font-size:11px; opacity:.65; margin-top:3px; text-align:right}
+.pill{position:absolute; z-index:2; border-radius:14px; padding:10px 14px; font-size:14px; font-weight:600; display:flex; align-items:center; gap:9px; white-space:nowrap}
+.pill .k{color:var(--accent); font-size:16px}
+.pill.p1{left:0; top:8%}
+.pill.p2{right:0; bottom:10%}
+.stage .tag{position:absolute; right:6px; top:6px; z-index:2; font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:rgba(255,255,255,.6)}
+
+/* Band: endless scrolling ticker */
+.band .wrap{max-width:none; padding:0; display:block; overflow:hidden}
+.band .track{display:flex; width:max-content; padding-block:15px; animation:ticker 32s linear infinite}
+.band .track span{padding-right:44px; display:inline-flex; align-items:center; gap:44px}
+.band .track span::after{content:"✦"; font-size:14px; opacity:.55}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* Services: lift on hover, accent edge */
+.svc{position:relative; overflow:hidden; border-radius:16px}
+.svc::before{content:""; position:absolute; inset:0 0 auto; height:3px; background:linear-gradient(90deg, var(--accent), var(--pop)); transform:scaleX(.25); transform-origin:left; transition:transform .3s ease}
+.svc:hover::before{transform:scaleX(1)}
+.svc:hover{box-shadow:0 18px 40px color-mix(in srgb, var(--ink) 14%, transparent)}
+.svc .ic{border-radius:12px; background:linear-gradient(140deg, var(--ink), color-mix(in srgb, var(--ink) 70%, var(--pop)))}
+.swipe{display:none; font-family:var(--mono); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2)}
+
+/* How it works: glass steps on a glowing dark ground */
+.steps{background:
+  radial-gradient(50% 80% at 100% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
+  radial-gradient(40% 70% at 0% 100%, color-mix(in srgb, var(--pop) 20%, transparent), transparent 70%), var(--ink)}
+.steplist li{border:1px solid rgba(255,255,255,.14); border-top:3px solid var(--accent); border-radius:16px; padding:20px; background:rgba(255,255,255,.05); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px)}
+
+.card{border-radius:16px}
+.float{box-shadow:0 0 0 6px color-mix(in srgb, var(--wa) 22%, transparent), 0 10px 24px rgba(0,0,0,.3)}
+
+@media (max-width:860px){
+  .hero .wrap{padding-block:36px 44px}
+  .stage{min-height:420px; padding:40px 0 30px}
+  .pill.p1{top:0} .pill.p2{bottom:0}
+  /* swipeable service cards on phones */
+  .services{display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:12px; padding-bottom:12px; margin-inline:calc(-1 * max(18px, env(safe-area-inset-left,0px))); padding-inline:max(18px, env(safe-area-inset-left,0px)); scrollbar-width:none}
+  .services::-webkit-scrollbar{display:none}
+  .svc{flex:0 0 80%; scroll-snap-align:start}
+  .swipe{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  .band .track{animation:none; flex-wrap:wrap; width:auto; justify-content:center}
+  .band .track span[aria-hidden]{display:none}
+  .svc::before{transition:none}
+}
+
+/* A lone review spans the row instead of sitting in one third of it */
+.reviews .rev:only-child{grid-column:1/-1; max-width:760px}
+.reviews .rev:only-child blockquote{font-size:20px}
+
+</style>
+<div class="preview"><div class="wrap"><span>Free sample website for Trellies Burglar Security Gates</span><span>Draft by I.S.O.</span></div></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Trellies Burglar Security Gates home">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><defs><linearGradient id="mg-lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent)"/><stop offset="1" style="stop-color:var(--pop)"/></linearGradient></defs><rect width="38" height="38" rx="10" fill="var(--ink)"/><rect x="1.25" y="1.25" width="35.5" height="35.5" rx="9" fill="none" stroke="url(#mg-lg)" stroke-width="1.5"/><text x="19" y="25.1" text-anchor="middle" font-family="Barlow Semi Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="17" letter-spacing=".5" fill="url(#mg-lg)">TB</text></svg>
+      <span>Trellies<small>BURGLAR SECURITY GATES · JOHANNESBURG</small></span>
+    </a>
+    <nav class="links" aria-label="Sections"><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a><a href="#quote">Get a quote</a></nav>
+    <a class="btn wa sm" href="https://wa.me/27790476718" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-block:0">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Security Gates · Sophiatown, Johannesburg</div>
+        <h1>Security gates fitted <span class="mark">right</span>, on time.</h1>
+        <p class="lead">Burglar security gates, trellis doors and repairs for homes and businesses around Johannesburg. Send us the job on WhatsApp and we&#x27;ll come back to you with a quote.</p>
+        <div class="cta"><a class="btn wa" href="https://wa.me/27790476718?text=Hi%20Trellies%20Burglar%20Security%20Gates%2C%20I%27d%20like%20a%20quote%20for%20some%20work." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3z"/></svg> WhatsApp us</a><a class="btn ghost" href="tel:+27790476718">Call 079 047 6718</a></div>
+        <ul class="facts"><li class="star"><b>★</b>&nbsp;5.0 on Google · 8 reviews</li></ul>
+      </div>
+      <figure class="stage" style="margin:0" aria-label="Example WhatsApp chat with Trellies Burglar Security Gates"><span class="orb o1"></span><span class="orb o2"></span><span class="tag">Example chat</span><div class="glass chat"><div class="chat-top"><span class="av"><svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><defs><linearGradient id="mg-av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent)"/><stop offset="1" style="stop-color:var(--pop)"/></linearGradient></defs><rect width="38" height="38" rx="10" fill="var(--ink)"/><rect x="1.25" y="1.25" width="35.5" height="35.5" rx="9" fill="none" stroke="url(#mg-av)" stroke-width="1.5"/><text x="19" y="25.1" text-anchor="middle" font-family="Barlow Semi Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="17" letter-spacing=".5" fill="url(#mg-av)">TB</text></svg></span><span><b>Trellies Burglar Security Gates</b><small>WhatsApp Business</small></span></div><p class="bub in">Hi, I need security gates for my front and kitchen doors. Can you quote?<time>09:12</time></p><p class="bub out">Hi! Yes, send us a photo of each door and your area, and we&#x27;ll come back to you with a quote.<time>09:14</time></p><p class="bub in">Perfect, sending them now 👍<time>09:15</time></p></div><div class="glass pill p2"><span class="k">●</span>Security gates · Trellis doors · Burglar proofing</div></figure>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div class="wrap"><div class="track"><span>Security gates</span><span>Trellis doors</span><span>Burglar proofing</span><span>Repairs</span><span>Removals &amp; refits</span><span>Homes &amp; businesses</span><span aria-hidden="true"><span>Security gates</span><span>Trellis doors</span><span>Burglar proofing</span><span>Repairs</span><span>Removals &amp; refits</span><span>Homes &amp; businesses</span></span></div></div></div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What we do</div>
+        <h2>Security gate services</h2>
+        <p>From a new gate to fixing one that sticks, at your home or business.</p>
+      </div>
+      <div class="services"><article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 5 3 8.5 7 10 4-1.5 7-5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Security gates</h3><p>Security gates measured and fitted for doors and openings.</p></article><article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3h12v18M3 21h18M14.5 12h.01"/></svg></div><h3>Trellis doors</h3><p>Trellis and sliding security doors for patios and entrances.</p></article><article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6"/></svg></div><h3>Burglar proofing</h3><p>Burglar proofing for windows and openings around your home.</p></article><article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4a4.5 4.5 0 0 0-4.2 6.1L3.5 17a2 2 0 0 0 2.9 2.9l6.8-6.8A4.5 4.5 0 0 0 19.6 9l-3 .9-2-2 .9-3a4.5 4.5 0 0 0-1-.9z"/></svg></div><h3>Repairs</h3><p>Gates and doors that stick, drop or won&#x27;t lock, fixed properly.</p></article><article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h5v4l-2 1-6 11-3-1.5L13.5 8 12 6z"/></svg></div><h3>Removals &amp; refits</h3><p>Temporary removals and refits when you renovate or move.</p></article><article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4h10v17M14 9h6v12M7 8h4M7 12h4M7 16h4"/></svg></div><h3>Homes &amp; businesses</h3><p>Security for houses, complexes, offices and shops around Sophiatown.</p></article></div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">How it works</div>
+        <h2>From message to secure</h2>
+        <p>Getting a quote is one message away.</p>
+      </div>
+      <ol class="steplist"><li><h3>Send the job</h3><p>WhatsApp us what you need and a photo or two of the doors or windows.</p></li><li><h3>We quote</h3><p>We come back to you with the next steps and a quote.</p></li><li><h3>We fit it</h3><p>We book a time, fit the gates and keep you posted along the way.</p></li></ol>
+    </div>
+  </section>
+
+  <section id="reviews"><div class="wrap"><div class="head"><div class="eyebrow">Reviews</div><h2>What customers say</h2><p>5.0 stars from 8 Google reviews</p></div><div class="reviews"><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“My long time go to person at Maxidor is Enny, he is efficient and the best in his field! Thank you for the great service and product.”</blockquote><figcaption>Alex Brown, Google review</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“I use Maxidor very often for work. I have never had this level of service before. Enny has been an absolute pleasure to work with. He is punctual, professional and communicates. Maxidor will definitely continue being my first option thanks to this. 5 stars!”</blockquote><figcaption>Magz Watson, Google review</figcaption></figure></div></div></section>
+
+
+  <section id="google"><div class="wrap"><div class="head"><div class="eyebrow">Google</div><h2>Find us on Google</h2><p>This site links straight to our Google Business Profile, so you can find us on Maps, check our hours and leave a review.</p></div><div class="visit"><div class="card"><h3>Find us on Google Maps</h3><p class="muted">See where we work, our hours and directions on our Google listing.</p><div class="row"><a class="btn solid sm" href="https://www.google.com/maps?ftid=0x1e950bac61a40001:0x16b02a81b9ad040e" target="_blank" rel="noopener">Open on Google Maps</a></div></div><div class="card"><h3>Leave us a Google review</h3><p class="muted">Happy with the work? A short Google review helps other homeowners in Sophiatown find us.</p><div class="row"><a class="btn wa sm" href="https://www.google.com/maps?ftid=0x1e950bac61a40001:0x16b02a81b9ad040e" target="_blank" rel="noopener">★ Leave a Google review</a></div></div></div></div></section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Find us</div>
+        <h2>Contact</h2>
+      </div>
+      <div class="visit one">
+        <div class="card">
+          <h3>Contact</h3>
+          <p class="addr">6 Edith St, Sophiatown, Johannesburg, 2092</p><p class="muted">We come to you, so send a message with your area and a photo of the doors or windows.</p>
+          <p class="addr"><span class="num">079 047 6718</span></p>
+          <div class="row"><a class="btn wa sm" href="https://wa.me/27790476718" target="_blank" rel="noopener">WhatsApp us</a><a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&amp;query=Trellies+Burglar+Security+Gates+6+Edith+St%2C+Sophiatown%2C+Johannesburg%2C+2092" target="_blank" rel="noopener">Directions</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" style="padding-top:0">
+    <div class="wrap">
+      <div class="card" style="max-width:720px">
+        <div class="eyebrow">Get a quote</div>
+        <h2 style="font-size:clamp(30px,4vw,40px); margin:8px 0 18px">Tell us about the job</h2>
+        <form id="f" novalidate>
+          <div class="two">
+            <label for="nm">Your name<input id="nm" name="name" autocomplete="name" placeholder="Your name" required></label>
+            <label for="sb">Suburb<input id="sb" name="suburb" placeholder="e.g. Sophiatown"></label>
+          </div>
+          <label for="tp">Type of work
+            <select id="tp" name="type"><option>Security gates</option><option>Trellis doors</option><option>Burglar proofing</option><option>Repairs</option><option>Removals &amp; refits</option><option>Something else</option></select>
+          </label>
+          <label for="ds">What's going on?<textarea id="ds" name="details" placeholder="Describe the problem or the job" required></textarea></label>
+          <div class="row"><button class="btn wa" type="submit">Send on WhatsApp</button><span id="sent" aria-live="polite"></span></div>
+          <p class="note">This opens WhatsApp with your message ready to send to 079 047 6718.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span><b>Trellies Burglar Security Gates</b> · 6 Edith St, Sophiatown, Johannesburg, 2092</span><span>Sample site by I.S.O.</span></div></footer>
+
+<a class="float" href="https://wa.me/27790476718" target="_blank" rel="noopener" aria-label="WhatsApp Trellies Burglar Security Gates"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3z"/></svg></a>
+
+<script>
+(function(){
+  var d = new Date().getDay();
+  var r = document.querySelector('table.hours tr[data-d="'+d+'"]'); if(r) r.className='today';
+  document.getElementById('f').addEventListener('submit', function(e){
+    e.preventDefault();
+    var g = function(id){ return document.getElementById(id).value.trim(); };
+    if(!g('nm') || !g('ds')){ document.getElementById('sent').textContent = 'Add your name and a short description first.'; return; }
+    var msg = 'Hi Trellies Burglar Security Gates, my name is ' + g('nm') + (g('sb') ? ' (' + g('sb') + ')' : '') + '. Job: ' + g('tp') + '. ' + g('ds');
+    var a = document.createElement('a'); a.href = 'https://wa.me/27790476718?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    document.getElementById('sent').textContent = 'Opening WhatsApp with your message.';
+  });
+})();
+</script>
+</body></html>
